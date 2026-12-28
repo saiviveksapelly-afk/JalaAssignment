@@ -1,0 +1,2 @@
+Java I/O sample text.
+This file is used by the read examples.
